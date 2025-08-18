@@ -8,11 +8,11 @@ app.use(cors())
 app.use(express.json({ limit: '25mb' }))
 
 const cfg = {
-  user: process.env.SQLSERVER_USER || 'sa',
-  password: process.env.SQLSERVER_PASSWORD || 'TuPassword123',
+  user: process.env.SQLSERVER_USER || 'DESKTOP-7ML8D7P\SQLSERVER2022',
+  password: process.env.SQLSERVER_PASSWORD || '',
   server: process.env.SQLSERVER_SERVER || 'localhost',
-  database: process.env.SQLSERVER_DATABASE || 'master',
-  options: {
+  database: process.env.SQLSERVER_DATABASE || 'ProyectoNormalizacion',
+options: {
     encrypt: String(process.env.SQLSERVER_ENCRYPT||'false') === 'true',
     trustServerCertificate: String(process.env.SQLSERVER_TRUST_CERT||'true') === 'true'
   },
